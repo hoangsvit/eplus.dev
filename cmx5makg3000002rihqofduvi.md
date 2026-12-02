@@ -48,6 +48,24 @@ According to MoMo's announcement, the promotion is intended for users who:
 
 ## How to Claim the Offer
 
+![](https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/b8d1ed23-fd6b-46ae-9701-ee22c49682ff.png align="center")
+
+![](https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/5b6ec481-e0a3-4ac6-95d6-d22e11f14cfa.png align="center")
+
+![](https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/de70e7f4-734b-42d6-9ceb-f02f67e207e1.png align="center")
+
+![](https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/af3503c6-09e2-45be-a40c-82e79bfc511c.png align="center")
+
+![](https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/2d0668ba-7b89-4277-84c5-774f7bdff09c.png align="center")
+
+![](https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/a6e3174c-d729-4a7e-834f-4d3e8dd2b16f.png align="center")
+
+![](https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/a5ef3cac-413b-4fa6-b1b6-68c44ba1da26.png align="center")
+
+![](https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/a6063a9a-1486-4e52-8d31-90034f03a1cb.png align="center")
+
+![](https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/f47801bf-2bce-4695-bb19-bd67412a19c5.png align="center")
+
 ### Method 1: Android
 
 1. Open the Google Play Store.
