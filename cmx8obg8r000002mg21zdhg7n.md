@@ -13,9 +13,9 @@ tags: google-one, gemini, google-ai-ultra, eplus-ai-toolkit-plan-a-from-30-gb-gm
 
 *From a 30 GB + Gmail Add-on subscription to Google AI Ultra.*
 
-The ePlus AI Toolkit provides an interactive terminal dashboard for exploring Google AI subscription offers and managing supported subscription workflows through Android and Google Play.
+The **ePlus AI Toolkit** provides an interactive terminal dashboard for exploring Google AI subscription offers and managing supported subscription workflows through Android and **Google Play**.
 
-In this guide, we will explore **Plan A**, a three-stage subscription transition involving Google One, Gmail Professional Add-on, and Google AI Ultra.
+In this guide, we will explore **Plan A**, a three-stage subscription transition involving **Google One, Gmail Professional Add-on**, and **Google AI Ultra**.
 
 > **Last updated:** December 4, 2026
 
