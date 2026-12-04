@@ -35,9 +35,9 @@ This is a documented subscription workflow, not an official Google promotional p
 
 Before getting started, make sure you have:
 
-- A Windows computer with the ePlus AI Toolkit configured.
-- MuMuPlayer with a working ADB connection.
-- Google Play Store and Google One.
+- A **Windows/MacOS/Linux** computer with the **ePlus AI Toolkit** configured.
+- **MuMuPlayer** with a working **ADB** connection.
+- **Google Play Store** and **Google One**.
 - An authorized Google account.
 - A valid payment method accepted by Google Play.
 
