@@ -52,42 +52,36 @@ Before getting started, make sure you have:
 
 Follow the repository documentation to prepare your environment.
 
-## Step 1 — Device and subscription preparation
+## Step 1 — Check Device & Offers (Optional)
 
-Launch the toolkit and ensure that your Android environment is connected successfully.
+You can skip this step.
 
-Verify your Google account and its existing subscriptions directly through Google Play.
+The latest dashboard allows users to start directly from Step 2 without manually running the offer discovery stage first.
 
-The Device & Offers discovery stage is optional for browsing available offers. However, skipping discovery does not establish subscription eligibility.
+Device readiness, account verification, and applicable checkout requirements still apply.
 
-## Step 2 — 30 GB + Gmail Professional Add-on
+## Step 2 — Initial Subscription
 
-The initial stage establishes the base subscription configuration.
+The initial subscription configuration consists of:
 
-Review the available bundle, initial payment, recurring charges, and subscription terms in Google Play.
+- 30 GB storage
+- Gmail Professional Add-on
 
-After processing, confirm the actual subscription status before continuing.
+The documented initial subscription cost is $3.08, including tax.
 
-## Step 3 — Google AI Ultra
+Review the actual Google Play checkout amount and confirm the resulting subscription before proceeding.
 
-The second stage represents the transition from the Gmail Professional Add-on to Google AI Ultra 30 TB while retaining the base storage plan.
+## Step 3 — Subscription Change
 
-Pay particular attention to:
+This stage concerns the transition from the existing subscription configuration to one that includes Google AI Ultra.
 
-- The subscription being replaced.
-- The amount payable immediately.
-- Any applicable taxes.
-- The next renewal amount and date.
+Review the subscription items, immediate charges, effective date, and upcoming renewal price directly in Google Play.
 
-A successful toolkit operation does not necessarily mean the subscription has been activated. Google Play remains the authoritative source for billing and subscription status.
+## Step 4 — Final Subscription Configuration
 
-## Step 4 — Final subscription configuration
+This stage concerns the final subscription configuration.
 
-The final stage is intended to leave Google AI Ultra as the remaining subscription.
-
-Check whether the removal of the base storage plan takes effect immediately or at the next billing cycle.
-
-Verify the final configuration in Google Play before considering the process complete.
+Verify the active subscription and its renewal details directly in Google Play. A successful toolkit operation alone does not guarantee subscription activation.
 
 ## Pricing and important considerations
 
