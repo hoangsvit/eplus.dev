@@ -43,7 +43,7 @@ Before getting started, make sure you have:
 
 <div data-node-type="callout">
 <div data-node-type="callout-emoji">💡</div>
-<div data-node-type="callout-text"><p><strong>Google AI Ultra — actual payment of US$2.98.</strong> The reported initial payment for Google AI Ultra is <strong>US$2.98</strong>. This is a paid subscription, not a card verification hold, an estimated starting balance, or a free offer. The discounted price is not a guarantee of eligibility or future renewal pricing. Confirm the actual charge and renewal terms in Google Play before paying. Access and refunds are not guaranteed.</p></div>
+<div data-node-type="callout-text"><p><strong>Total initial cost — potentially as low as US$3.08 (including tax).</strong> According to the maintainer, the entire subscription-change workflow may cost only <strong>US$3.08</strong> upfront if subsequent changes incur no additional charges. The documented initial subscription to <strong>30 GB + Gmail Professional Add-on</strong> is US$0.89/month + US$2.00/month, plus US$0.14 state sales tax and US$0.05 local sales tax, totaling <strong>US$3.08/month</strong> for that initial bundle. This is a real subscription charge, not a card verification hold or the recurring price of Google AI Ultra. The receipt documents only the initial bundle; it does not establish the cost or success of later changes. Taxes, eligibility, additional charges and renewal prices may vary. Review each Google Play checkout before confirming. Continued access and refunds are not guaranteed.</p></div>
 </div>
 
 **GitHub repository:** <https://github.com/hoangsvit/google-ai>
