@@ -41,6 +41,11 @@ Before getting started, make sure you have:
 - An authorized Google account.
 - A valid payment method accepted by Google Play.
 
+<div data-node-type="callout">
+<div data-node-type="callout-emoji">💡</div>
+<div data-node-type="callout-text"><p><strong>Google AI Ultra — actual payment of US$2.98.</strong> The reported initial payment for Google AI Ultra is <strong>US$2.98</strong>. This is a paid subscription, not a card verification hold, an estimated starting balance, or a free offer. The discounted price is not a guarantee of eligibility or future renewal pricing. Confirm the actual charge and renewal terms in Google Play before paying. Access and refunds are not guaranteed.</p></div>
+</div>
+
 **GitHub repository:** <https://github.com/hoangsvit/google-ai>
 
 Follow the repository documentation to prepare your environment.
