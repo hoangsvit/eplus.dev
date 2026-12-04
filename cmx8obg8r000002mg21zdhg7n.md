@@ -111,6 +111,8 @@ Some toolkit versions may initiate checkout actions automatically. Review the re
 
 ![](https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/92a9bdfe-3203-4bef-92b5-4cc1d20ce3bc.png align="center")
 
+![](https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/6ab9cf8c-6437-47d8-be83-e39754dad28f.png align="center")
+
 ### Stage 2 — Google AI Ultra transition
 
 ![](https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/e89b52c9-3363-421e-acf1-cddb925a2625.png align="center")
