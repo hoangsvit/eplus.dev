@@ -3,7 +3,7 @@
 ### #Blog posts
 
 <!-- BLOG-POST-LIST:START -->
- - 🧰 [ePlus AI Toolkit Plan A: From 30 GB + Gmail Add-on to Google AI Ultra](https://eplus.dev/eplus-ai-toolkit-plan-a-from-30-gb-gmail-add-on-to-google-ai-ultra) - 2026-12-04
+ - 🧰 [Google AI Ultra 30TB: Plan A Subscription Guide with ePlus AI Toolkit](https://eplus.dev/google-ai-ultra-30tb-plan-a-subscription-guide-with-eplus-ai-toolkit) - 2026-12-04
  - 😺 [Daily Tech Brief — 04/12/2026](https://eplus.dev/daily-tech-brief-04-12-2026) - 2026-12-04
  - 🗽 [How to Change or Create a Google Payments Profile &lpar;2026 Guide&rpar;](https://eplus.dev/how-to-change-or-create-a-google-payments-profile-2026-guide) - 2026-12-04
  - 🌜 [The Arcade Base Camp December 2026](https://eplus.dev/the-arcade-base-camp-december-2026) - 2026-12-03
