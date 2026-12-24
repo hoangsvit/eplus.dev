@@ -4,7 +4,7 @@ seoTitle: "MoMo Honeypot: Bẫy an ninh mạng hay sự cố rò rỉ dữ liệ
 seoDescription: "Phân tích MoMo Honeypot bằng OSINT, URLScan, Wayback Machine và VirusTotal để xác minh lịch sử endpoint và nghi vấn rò rỉ dữ liệu tháng 12/2026."
 datePublished: 2026-12-24T06:32:44.804Z
 cuid: cmy16pyqa000002l7g66hacmm
-slug: momo-honeypot-b-y-an-ninh-m-ng-hay-s-c-r-r-d-li-u
+slug: momo-honeypot-bay-an-ninh-mang-hay-su-co-ro-ri-du-lieu
 cover: https://cdn.hashnode.com/uploads/covers/5f802df9bbabf10ec84d9fe8/b8369045-5d67-46c9-99bd-e2162ff3980d.png
 ogImage: https://cdn.hashnode.com/uploads/og-images/5f802df9bbabf10ec84d9fe8/939a36d6-7528-494f-b21e-d42c8422c5d2.png
 tags: momo, momo-honeypot-b-y-an-ninh-m-ng-hay-s-c-r-r-d-li-u, momo-money
